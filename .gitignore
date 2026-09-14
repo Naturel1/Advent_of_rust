@@ -22,3 +22,6 @@ target
 
 # remove input
 *.txt
+
+# env
+.env

@@ -4,3 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+ureq = "2.12"
+md5 = "0.8.1"
+regex = "1.13.1"
+fancy-regex = "0.19.2"

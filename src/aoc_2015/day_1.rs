@@ -1,5 +1,4 @@
-pub fn first_star() -> i32{
-    let input = include_str!("day_1.txt");
+pub fn first_star(input: &str) -> i32 {
     let mut floor: i32 = 0;
     for c in input.chars(){
         match c {
@@ -11,8 +10,7 @@ pub fn first_star() -> i32{
     floor
 }
 
-pub fn bonus_star() -> i32{
-    let input = include_str!("day_1.txt");
+pub fn bonus_star(input: &str) -> i32 {
     let mut floor: i32 = 0;
     let mut counter: i32 = 0;
     for c in input.chars(){

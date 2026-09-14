@@ -27,26 +27,26 @@ impl Box {
     }
 }
 
-pub fn first_star() -> i32{
-    let input: Vec<Box> = include_str!("day_2.txt")
+pub fn first_star(input: &str) -> i32 {
+    let boxes: Vec<Box> = input
         .lines()
         .filter(|line| !line.is_empty())
         .map(Box::from_str).collect();
     let mut result: i32 = 0;
-    for x in input {
+    for x in boxes {
         result += (2*x.l*x.w) + (2*x.w*x.h) + (2*x.h*x.l);
         result += x.smallest_side();
     }
     result
 }
 
-pub fn bonus_star() -> i32{
-    let input: Vec<Box> = include_str!("day_2.txt")
+pub fn bonus_star(input: &str) -> i32 {
+    let boxes: Vec<Box> = input
         .lines()
         .filter(|line| !line.is_empty())
         .map(Box::from_str).collect();
     let mut result: i32 = 0;
-    for x in input {
+    for x in boxes {
         let sorted_sizes = x.sorted_vec();
         result += (sorted_sizes[0] * 2) + (sorted_sizes[1] * 2);
         result += x.h * x.w * x.l;
