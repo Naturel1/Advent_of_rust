@@ -36,4 +36,8 @@ fn main() {
     println!("AOC 2026 day 2 first: {}", aoc_2026::day_2::first_star(&day_2_input));
     println!("AOC 2026 day 2 bonus: {}", aoc_2026::day_2::bonus_star(&day_2_input));
     println!("--------------------------");
+    let day_3_input: String = utils::fetch_input(2026, 3);
+    println!("AOC 2026 day 3 first: {}", aoc_2026::day_3::first_star(&day_3_input));
+    println!("AOC 2026 day 3 bonus: {}", aoc_2026::day_3::bonus_star(&day_3_input));
+    println!("--------------------------");
 }

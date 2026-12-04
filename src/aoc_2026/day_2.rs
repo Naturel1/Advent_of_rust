@@ -6,7 +6,6 @@ pub fn first_star(input: &str) -> i32 {
     for x in input.trim().chars() {
         i += 1;
         while way[i % way.len()] != x {
-            println!("{} - {}", way[i%way.len()], x);
             i += 1;
         }
     }
